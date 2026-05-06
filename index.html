@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      body {
+        background-color: lightblue;
+        font-family: Arial;
+      }
+
+      h1 {
+        color: darkblue;
+      }
+
+      #count {
+        font-size: 80px;
+        color: white;
+      }
+
+      button {
+        padding: 10px;
+        margin: 10px;
+        font-size: 18px;
+        border-radius: 8px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+
+  <body>
+
+    <h1>Water Tracker</h1>
+
+    <p id="count">0</p>
+
+    <button onclick="increase()">+ Add Glass</button>
+
+    <button onclick="decrease()">- Remove Glass</button>
+
+    <script>
+
+      var count = 0;
+
+      function increase() {
+        count = count + 1;
+        document.getElementById('count').innerHTML = count;
+      }
+
+      function decrease() {
+        count = count - 1;
+        document.getElementById('count').innerHTML = count;
+      }
+
+
+    </script>
+
+  </body>
+</html>
